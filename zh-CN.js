@@ -1584,6 +1584,14 @@
     '.sk-prop-chip--auto',     // [auto] 标签
     '.sk-registry__name',      // 社区技能搜索结果名
     '.sk-registry__desc',      // 社区技能搜索结果描述
+    // Chat 页：AI 消息正文含英文标识符、工具名、双语内容，绝对不能翻
+    '.msg-body',               // 消息正文（user / assistant / tool）
+    '.msg-text-seg',           // 消息文本段（流式渲染用）
+    '.msg-attachment-text',    // 附件文本
+    '.msg-artifact-card__name',// artifact 文件名
+    '.msg-artifact-preview',   // 预览区
+    // Tool / tool-output 在 chat 里有独立 class
+    '.tool-call', '.tool-output',
     // 视觉/装饰元素，不该翻
     '.sk-group__caret',        // ▾ / ▸ 折叠箭头
     '.sk-card__emoji',         // 技能卡 emoji
